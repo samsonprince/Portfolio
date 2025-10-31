@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Samson Prince | Data Analyst Portfolio</title>
+  <meta name="description" content="Portfolio website of Samson Prince, Data Analyst skilled in Excel, SQL, Power BI, and Python. Showcasing dashboards, insights, and analytics projects.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">Samson Prince</h1>
+      <nav>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h2>Data Analyst | Turning Data into Actionable Insights</h2>
+      <p>I specialize in transforming raw data into meaningful business insights using Excel, SQL, Power BI, and Python. Here’s a selection of my analytical work.</p>
+      <a href="#projects" class="btn-primary">View My Work</a>
+    </div>
+  </section>
+
+  <section id="projects" class="projects-section">
+    <div class="container">
+      <h2>Featured Projects</h2>
+
+      <div class="project-card">
+        <img src="images/dashboard1.webp" alt="Sales Performance Dashboard" loading="lazy">
+        <div>
+          <h3>Sales Performance Dashboard (Power BI)</h3>
+          <p>Built an interactive Power BI dashboard for a retail client to analyze regional sales trends, customer segments, and product performance. Improved decision-making time by 40%.</p>
+          <p class="tools">Tools: Power BI, DAX, Excel</p>
+          <a href="#" class="link">View Project →</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <img src="images/dashboard2.webp" alt="Customer Churn Analysis" loading="lazy">
+        <div>
+          <h3>Customer Churn Analysis (Python + SQL)</h3>
+          <p>Used SQL for data extraction and Python for predictive modeling to identify high-risk churn customers. Achieved 85% model accuracy and proposed retention strategies.</p>
+          <p class="tools">Tools: Python, SQL, Pandas, Matplotlib</p>
+          <a href="#" class="link">View Project →</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <img src="images/dashboard3.webp" alt="HR Analytics Dashboard" loading="lazy">
+        <div>
+          <h3>HR Analytics Dashboard (Excel)</h3>
+          <p>Created an HR analytics dashboard to monitor employee performance, attrition rate, and hiring metrics. Enabled management to identify workforce trends quickly.</p>
+          <p class="tools">Tools: Excel, Pivot Tables, Charts</p>
+          <a href="#" class="link">View Project →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="skills-section">
+    <div class="container">
+      <h2>Technical Skills</h2>
+      <ul class="skills-list">
+        <li>Microsoft Excel (Advanced formulas, dashboards, Pivot Tables)</li>
+        <li>SQL (Joins, CTEs, Window Functions, Data Cleaning)</li>
+        <li>Power BI (DAX, Data Modeling, Interactive Reports)</li>
+        <li>Python (Pandas, NumPy, Matplotlib, Seaborn)</li>
+        <li>Data Cleaning & Visualization</li>
+        <li>Business Intelligence & Reporting</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="about" class="about-section">
+    <div class="container">
+      <h2>About Me</h2>
+      <p>I am a results-driven Data Analyst with a passion for uncovering insights from data to drive business growth. With hands-on experience in analytics tools like Power BI, Excel, and SQL, I focus on delivering data-backed decisions that improve efficiency and profitability.</p>
+      <p>Currently seeking opportunities to apply my analytical and visualization skills to real-world business problems.</p>
+      <a href="assets/resume.pdf" class="btn-primary" download>Download Resume</a>
+    </div>
+  </section>
+
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <h2>Contact Me</h2>
+      <p>Interested in discussing an opportunity or project? Let’s connect!</p>
+      <p>Email: <a href="mailto:samsonprince2101@gmail.com">samsonprince2101@gmail.com</a></p>
+      <p>LinkedIn: <a href="www.linkedin.com/in/samsonprincer" target="_blank">www.linkedin.com/in/samsonprincer</a></p>
+      <p>GitHub: <a href="https://github.com/samsonprince" target="_blank">github.com/samsonprincer</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© <span id="year"></span> Samson Prince | Data Analyst Portfolio</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
